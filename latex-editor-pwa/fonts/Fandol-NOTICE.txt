@@ -1,0 +1,1 @@
+Project Fandol fonts by Clerk Ma and Jie Su. Copyright (C) 2012-2013 the Fandol team. Distributed under GPL-3.0-or-later with font embedding exception (CTAN package metadata: https://ctan.org/pkg/fandol). Source: https://ctan.org/tex-archive/fonts/fandol
